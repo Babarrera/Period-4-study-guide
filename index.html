@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APUSH Period 4 Study Guide (1800-1848)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 2.5rem 0;
+            text-align: center;
+            border-radius: 0 0 15px 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 2.5rem;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .period-info {
+            background-color: #e8f4fc;
+            border-left: 5px solid #3498db;
+            padding: 1.2rem;
+            margin-bottom: 2rem;
+            border-radius: 0 8px 8px 0;
+        }
+        .theme-section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 1.8rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid;
+            transition: transform 0.3s ease;
+        }
+        .theme-section:hover {
+            transform: translateY(-5px);
+        }
+        .theme-1 { border-top-color: #e74c3c; }
+        .theme-2 { border-top-color: #2ecc71; }
+        .theme-3 { border-top-color: #9b59b6; }
+        .theme-4 { border-top-color: #f39c12; }
+        .theme-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.2rem;
+            color: #2c3e50;
+        }
+        .theme-title i {
+            font-size: 1.8rem;
+            margin-right: 15px;
+        }
+        .theme-title h2 {
+            font-size: 1.8rem;
+        }
+        .core-idea {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1.2rem 0;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .evidence-list {
+            padding-left: 1.5rem;
+            margin: 1.2rem 0;
+        }
+        .evidence-list li {
+            margin-bottom: 0.8rem;
+        }
+        .saq-chart-container {
+            overflow-x: auto;
+            margin: 3rem 0;
+        }
+        .saq-chart {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .saq-chart thead {
+            background-color: #2c3e50;
+            color: white;
+        }
+        .saq-chart th, .saq-chart td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        .saq-chart tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .saq-chart tbody tr:hover {
+            background-color: #f1f7fd;
+        }
+        .strategy-box {
+            background: linear-gradient(135deg, #1a2980, #26d0ce);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2.5rem 0;
+        }
+        .strategy-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .strategy-box h3 i {
+            margin-right: 12px;
+        }
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+        }
+        .step {
+            flex: 1;
+            min-width: 250px;
+            background-color: rgba(255,255,255,0.15);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 0.8rem;
+        }
+        .step-number {
+            display: inline-block;
+            background-color: white;
+            color: #1a2980;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 32px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            padding: 10px 20px;
+            background-color: #4a6491;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: flex;
+            align-items: center;
+        }
+        .nav-btn:hover {
+            background-color: #2c3e50;
+        }
+        .nav-btn i {
+            margin-right: 8px;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .theme-title h2 { font-size: 1.5rem; }
+            .steps { flex-direction: column; }
+            .step { min-width: 100%; margin: 0.8rem 0; }
+            .nav-buttons { flex-direction: column; align-items: center; }
+            .nav-btn { width: 90%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-landmark"></i> APUSH Period 4 Study Guide</h1>
+            <p>1800 - 1848 | Based exclusively on provided transcripts | SAQ Preparation</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="period-info">
+            <h3><i class="fas fa-clock"></i> Period 4 At A Glance</h3>
+            <p><strong>Core Question:</strong> What does it mean to be American, and who gets to participate?</p>
+            <p><strong>Key Dates:</strong> 1803 (Louisiana Purchase), 1812-15 (War of 1812), 1820 (Missouri Compromise), 1823 (Monroe Doctrine), 1828 (Jackson Election), 1830 (Indian Removal Act), 1848 (Seneca Falls).</p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="scrollToTheme('theme1')"><i class="fas fa-vote-yea"></i> Democracy</button>
+            <button class="nav-btn" onclick="scrollToTheme('theme2')"><i class="fas fa-industry"></i> Market Revolution</button>
+            <button class="nav-btn" onclick="scrollToTheme('theme3')"><i class="fas fa-handshake"></i> Reform Movements</button>
+            <button class="nav-btn" onclick="scrollToTheme('theme4')"><i class="fas fa-balance-scale"></i> Federal Power</button>
+            <button class="nav-btn" onclick="scrollToTheme('chart')"><i class="fas fa-table"></i> SAQ Chart</button>
+        </div>
+
+        <div class="theme-section theme-1" id="theme1">
+            <div class="theme-title">
+                <i class="fas fa-vote-yea" style="color: #e74c3c;"></i>
+                <h2>Theme 1: Expansion of Democracy</h2>
+            </div>
+            <div class="core-idea">
+                <i class="fas fa-lightbulb"></i> <strong>Core Idea:</strong> Voting rights (the franchise) expanded for white men, leading to new campaign styles and the rise of Andrew Jackson.
+            </div>
+            <h3><i class="fas fa-key"></i> Key Evidence (from transcripts):</h3>
+            <ul class="evidence-list">
+                <li>The <strong>Panic of 1819</strong> caused an economic depression, revealing that many suffering Americans could not vote to hold leaders accountable. This sparked a movement to <strong>remove property qualifications</strong> for voting.</li>
+                <li>Western frontier states already had <strong>universal white male suffrage</strong>, which eastern states like New York used as an argument to expand their own voting rights.</li>
+                <li>By <strong>1825</strong>, most eastern states had eliminated or reduced property requirements.</li>
+                <li><strong>Andrew Jackson</strong> capitalized on this new electorate in the <strong>1828 election</strong>. He campaigned directly to the "common man," while John Quincy Adams did not, leading to Jackson's victory as the "Common Man" president.</li>
+            </ul>
+        </div>
+
+        <div class="theme-section theme-2" id="theme2">
+            <div class="theme-title">
+                <i class="fas fa-industry" style="color: #2ecc71;"></i>
+                <h2>Theme 2: The Market Revolution</h2>
+            </div>
+            <div class="core-idea">
+                <i class="fas fa-lightbulb"></i> <strong>Core Idea:</strong> The U.S. economy shifted from subsistence farming to industrial, commercial production, changing how and where people worked and lived.
+            </div>
+            <h3><i class="fas fa-key"></i> Key Evidence (from transcripts):</h3>
+            <ul class="evidence-list">
+                <li><strong>Technology & Innovation</strong>: <strong>Eli Whitney</strong> introduced <strong>interchangeable parts</strong>, revolutionizing manufacturing. The <strong>telegraph</strong> (1844) allowed instant communication over distance, and the <strong>mechanical reaper</strong> transformed agriculture.</li>
+                <li><strong>Infrastructure</strong>: Government-sponsored <strong>roads</strong> (Cumberland Road), <strong>canals</strong> (Erie Canal), and later <strong>railroads</strong> connected regions, creating a national market.</li>
+                <li><strong>Labor & Society</strong>: Factories used <strong>unskilled labor</strong>. <strong>Irish and German immigrants</strong> (2+ million between 1820s-40s) provided cheap labor in northern cities. This led to the growth of a distinct <strong>middle class</strong> and a <strong>working class</strong> of "wage slaves."</li>
+            </ul>
+        </div>
+
+        <div class="theme-section theme-3" id="theme3">
+            <div class="theme-title">
+                <i class="fas fa-handshake" style="color: #9b59b6;"></i>
+                <h2>Theme 3: Reform Movements (Inspired by the Second Great Awakening)</h2>
+            </div>
+            <div class="core-idea">
+                <i class="fas fa-lightbulb"></i> <strong>Core Idea:</strong> A wave of religious revivalism (the <strong>Second Great Awakening</strong>) emphasized social reform and perfecting society.
+            </div>
+            <h3><i class="fas fa-key"></i> Key Evidence (from transcripts):</h3>
+            <ul class="evidence-list">
+                <li><strong>Temperance</strong>: The <strong>American Temperance Society</strong> (1826) aimed to curb alcohol consumption, especially among the working class. Several states passed <strong>prohibition laws</strong> by the 1850s.</li>
+                <li><strong>Abolitionism</strong>: <strong>David Walker</strong> wrote <em>An Appeal to the Colored Citizens of the World</em> (1829) calling for immediate abolition, possibly by force. <strong>William Lloyd Garrison</strong> published <em>The Liberator</em> and argued for immediate emancipation. <strong>Frederick Douglass</strong> became a leading voice through his narratives and speeches.</li>
+                <li><strong>Women's Rights</strong>: The <strong>Seneca Falls Convention</strong> (1848), organized by <strong>Lucretia Mott</strong> and <strong>Elizabeth Cady Stanton</strong>, issued the <strong>Declaration of Sentiments</strong>, demanding full equality, including the right to vote.</li>
+            </ul>
+        </div>
+
+        <div class="theme-section theme-4" id="theme4">
+            <div class="theme-title">
+                <i class="fas fa-balance-scale" style="color: #f39c12;"></i>
+                <h2>Theme 4: Federal Power & Sectional Tensions</h2>
+            </div>
+            <div class="core-idea">
+                <i class="fas fa-lightbulb"></i> <strong>Core Idea:</strong> The power of the federal government was tested and expanded, while regional differences over economics and slavery grew.
+            </div>
+            <h3><i class="fas fa-key"></i> Key Evidence (from transcripts):</h3>
+            <ul class="evidence-list">
+                <li><strong>Federal Power</strong>:
+                    <ul>
+                        <li><strong>John Marshall's Supreme Court</strong>: <em>Marbury v. Madison</em> (1803) established <strong>judicial review</strong>. <em>McCulloch v. Maryland</em> (1819) confirmed federal supremacy over states.</li>
+                        <li><strong>Andrew Jackson</strong>: He expanded executive power during the <strong>Nullification Crisis</strong> (threatening force against South Carolina) and by vetoing the <strong>Second Bank of the United States</strong>.</li>
+                    </ul>
+                </li>
+                <li><strong>Sectionalism & Slavery</strong>:
+                    <ul>
+                        <li><strong>Missouri Compromise</strong> (1820): Admitted Missouri as a slave state and Maine as free, drawing the <strong>36°30' line</strong> to divide future slave/free territories.</li>
+                        <li><strong>Southern Defense</strong>: Leaders like <strong>John C. Calhoun</strong> began arguing slavery was a <strong>"positive good"</strong>.</li>
+                        <li><strong>Indian Removal</strong>: Jackson's <strong>Indian Removal Act</strong> (1830) led to the <strong>Trail of Tears</strong>, defying the Supreme Court's <em>Worcester v. Georgia</em> ruling.</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+        <div class="strategy-box">
+            <h3><i class="fas fa-clipboard-list"></i> How to Use This Guide for an SAQ</h3>
+            <p>For any question, use the <strong>Claim-Evidence-Explanation (C-E-E)</strong> structure.</p>
+            <div class="steps">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <strong>Claim:</strong> Directly answer the prompt in one sentence.
+                </div>
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <strong>Evidence:</strong> Choose the most relevant fact from the guide.
+                </div>
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <strong>Explanation:</strong> Connect your evidence to your claim. Explain <em>how</em> or <em>why</em> it matters.
+                </div>
+            </div>
+        </div>
+
+        <div class="saq-chart-container" id="chart">
+            <h2><i class="fas fa-table"></i> SAQ Quick-Reference Chart</h2>
+            <p>Use this table to quickly locate evidence for common prompt types.</p>
+            <table class="saq-chart">
+                <thead>
+                    <tr>
+                        <th>Theme</th>
+                        <th>Possible SAQ Prompt</th>
+                        <th>Key Evidence (from your transcripts)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Democracy</strong></td>
+                        <td>Explain how democracy expanded.</td>
+                        <td>Panic of 1819, end of property requirements, Jackson's 1828 campaign.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Market Revolution</strong></td>
+                        <td>Describe one cause <em>or</em> effect.</td>
+                        <td>Interchangeable parts/Erie Canal <em>or</em> growth of middle class/immigrant labor.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reform</strong></td>
+                        <td>Connect the 2nd Great Awakening to a reform.</td>
+                        <td>Religious revival inspired Temperance, Abolition (Garrison/Douglass), or Women's Rights (Seneca Falls).</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Federalism</strong></td>
+                        <td>Explain a debate over federal power.</td>
+                        <td>Nullification Crisis (states' rights) <em>or</em> Jackson vetoing the National Bank.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sectionalism</strong></td>
+                        <td>Explain rising tensions over slavery.</td>
+                        <td>Missouri Compromise (balance of power) <em>or</em> Southern "positive good" argument.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            <p><strong>APUSH Period 4 Study Guide</strong> | Created from provided transcripts only | For SAQ preparation</p>
+            <p>All information sourced exclusively from the user-provided video transcripts.</p>
+        </footer>
+    </div>
+
+    <script>
+        function scrollToTheme(themeId) {
+            const element = document.getElementById(themeId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                element.style.backgroundColor = '#f0f8ff';
+                setTimeout(() => {
+                    element.style.backgroundColor = '';
+                }, 1500);
+            }
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('APUSH Period 4 Study Guide loaded successfully.');
+        });
+    </script>
+</body>
+</html>
